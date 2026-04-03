@@ -1,0 +1,30 @@
+{
+  "name": "analytics",
+  "version": "1.0.0",
+  "author": "HydeUI Team",
+  "entry_point": "main.lua",
+  "required_api": "1",
+  "enabled": true,
+  "permissions": [
+    "log",
+    "commands",
+    "storage",
+    "ui",
+    "site_fs"
+  ],
+  "dependencies": [],
+  "capabilities": [
+    "analytics",
+    "tracking",
+    "seo"
+  ],
+  "resources": {
+    "memory_mb": 50,
+    "storage_mb": 10,
+    "timeout_ms": 5000,
+    "cpu_percent": 25
+  },
+  "id": "hyde.analytics",
+  "description": "Integrates Google Analytics 4 and Plausible Analytics with Jekyll static sites",
+  "homepage": "https://github.com/alextheberge/hyde-plugin-analytics"
+}
